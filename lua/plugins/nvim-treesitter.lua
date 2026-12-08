@@ -12,7 +12,7 @@ return {
     -- 2. Install the parsers you need.
     --    This is a no‑op if they are already installed.
     --    The operation runs asynchronously by default – you don't need to wait.
-    local parsers = { "c", "lua", "vim", "vimdoc", "query", "markdown", "markdown_inline", "html" }
+    local parsers = { "c", "cpp", "lua", "vim", "vimdoc", "query", "markdown", "markdown_inline", "html" }
     require("nvim-treesitter").install(parsers)
 
     -- 3. Enable treesitter highlighting for the languages you use.

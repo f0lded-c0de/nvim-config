@@ -24,6 +24,3 @@ require("config.everforest")
 
 -- Telescope Config
 require("config.telescope")
-
--- ALE Config
-require("config.ALE")
